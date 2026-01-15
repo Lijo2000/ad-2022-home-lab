@@ -11,6 +11,9 @@ A hands-on project to build a functional Active Directory environment using Virt
      * Windows Server 202
      * Active Directory Tools
      * Group Policy Management Console 
-     * Windows 10 Enterprise 
+     * Windows 10 Enterprise
+# 4 . Troubleshooting and Challenges
+    * Challenge: Limited laptop RAM (8GB)
+    * Solution: Optimized the Server VM by disabling unnecessary background services and using "Server Core" concepts to keep the footprint under 2GB 
      
      
